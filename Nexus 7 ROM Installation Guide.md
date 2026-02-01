@@ -49,10 +49,10 @@ Install Homebrew if it has not already been installed
 Power on your device and set up with a wifi network. Do not worry about signing into a Google account, as everything will be wiped when the custom firmware is installed.
 
 Open settings and “About Device”  
-![Android 6.0 Main Settings Page]([image-url-or-path](https://raw.githubusercontent.com/dismal002/Nexus7_LineageOS_Guide/refs/heads/main/image-0014.png)
+![Android 6.0 Main Settings Page](https://raw.githubusercontent.com/dismal002/Nexus7_LineageOS_Guide/refs/heads/main/image-0014.png)
 
 Tap the Build Number 7 times until it says “You are now a Developer\!”  
-![Toast showing "You are now a Developer!"]([image-url-or-path](https://raw.githubusercontent.com/dismal002/Nexus7_LineageOS_Guide/refs/heads/main/image-0021.png)
+![Toast showing "You are now a Developer!"](https://raw.githubusercontent.com/dismal002/Nexus7_LineageOS_Guide/refs/heads/main/image-0021.png)
 Then Open Developer Options  
 ![Main Settings page now having Developer Options Enabled](https://raw.githubusercontent.com/dismal002/Nexus7_LineageOS_Guide/refs/heads/main/image-0024.png)
 Then, enable the toggle for OEM Unlocking  
