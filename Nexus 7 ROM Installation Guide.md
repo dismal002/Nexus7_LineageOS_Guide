@@ -8,7 +8,7 @@
 
 * [Android 10 ROM](https://archive.org/download/lineage_flox-ota-eng.dismal/lineage_flox-ota-eng.dismal.zip)  
 * [Recovery Image](https://archive.org/download/lineage_flox-ota-eng.dismal/recovery_revc_v4.img)  
-* [Repartition Package](%20https://xdaforums.com/attachments/sysrepart-flox-zip.5173241/)  
+* [Repartition Package](https://xdaforums.com/attachments/sysrepart-flox-zip.5173241/)  
 * [Root package](https://github.com/topjohnwu/Magisk/releases/download/v30.6/Magisk-v30.6.apk) (Rename from .apk to .zip after you are done downloading)
 
 ### Linux (Recommended)
