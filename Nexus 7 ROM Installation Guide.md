@@ -80,6 +80,7 @@ Once back in the bootloader mode, run the command
 ```fastboot boot /path/to/recovery\_revc\_v4.img  ```
 If successful, you should be on this “No Command” screen.  
 ![No Command Screen](https://raw.githubusercontent.com/dismal002/Nexus7_LineageOS_Guide/refs/heads/main/image-0032.png)
+
 Then press power and volume up until you get into this recovery menu  
 ![Android Recovery main menu](https://raw.githubusercontent.com/dismal002/Nexus7_LineageOS_Guide/refs/heads/main/image-0035.png)
 From there select “Apply Update”
